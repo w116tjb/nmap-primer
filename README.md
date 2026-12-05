@@ -1,7 +1,5 @@
 # Nmap Primer: Beginner to Advanced
 
-Dec 4, 2026 · @Travis
-
 Nmap is a free, open-source network mapper. It finds which hosts are up, which ports they expose, what software listens there, and what OS they run. The current release is Nmap 7.993 (2026-10-23), which ships with 620 NSE scripts. No command-line options were added in 7.99 through 7.993. The one flag change is that `--release-memory` is now a no-op ([changelog](https://nmap.org/changelog)).
 
 **Authorization first.** Scan only networks you own or have written permission to test. Scans against third-party hosts can breach acceptable-use policies and laws such as the CFAA. Inside an enterprise, get change approval before you run aggressive or evasion scans. Tell the SOC first so the scan does not trigger an incident.
